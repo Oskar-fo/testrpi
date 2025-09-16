@@ -1,0 +1,1 @@
+tilfeldigeTall = [3, 6, 1, 9, 7, 5]
